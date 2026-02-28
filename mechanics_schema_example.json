@@ -1,0 +1,13 @@
+{
+  "game_name": "Example Slot",
+  "provider": "Example Provider",
+  "volatility_rating": "High",
+  "rtp_percent": 96.2,
+  "feature_types": [
+    "Free Spins",
+    "Multiplier Wilds",
+    "Cascading Reels"
+  ],
+  "bonus_trigger_frequency_estimate": 0.03,
+  "progressive": false
+}
